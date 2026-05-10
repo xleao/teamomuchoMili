@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Feliz Aniversario 💜</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondos fluidos (Blobs) -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div id="hearts-container"></div>
+    
+    <div class="app-container">
+        <!-- Landing Screen -->
+        <div class="screen" id="welcome-screen">
+            <div class="envelope-wrapper" id="envelope">
+                <div class="envelope">
+                    <div class="flap"></div>
+                    <div class="pocket"></div>
+                    <div class="letter">
+                        <p>Para mi persona favorita...</p>
+                    </div>
+                    <div class="heart-seal">💜</div>
+                </div>
+                <p class="instruction">Toca la carta para abrir 💌</p>
+            </div>
+        </div>
+
+        <!-- Main Screen -->
+        <div class="screen hidden" id="main-screen">
+            <div class="glass-card">
+                <div class="cute-art">
+                    <img src="https://api.iconify.design/fluent-emoji:purple-heart.svg" alt="Cute emoji" class="main-emoji">
+                </div>
+                <h1 class="title">¡Feliz 1 Año<br>y 11 Meses!</h1>
+                <h2 class="subtitle">Mi amor hermosa, Mili 💜</h2>
+                
+                <div class="message-box">
+                    <p>Cada día a tu lado es una nueva aventura llena de sonrisas, amor y momentos inolvidables.</p>
+                    <p>¡Ya casi cumplimos 2 añitos juntos! Te amo muchísimo, con todo mi corazón. 🥰</p>
+                </div>
+
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <span class="number">1</span>
+                        <span class="label">Año</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="number">11</span>
+                        <span class="label">Meses</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="number">∞</span>
+                        <span class="label">Amor</span>
+                    </div>
+                </div>
+
+                <button class="cute-btn" id="love-btn">¡Te Amo! ✨</button>
+            </div>
+        </div>
+
+        <!-- Flow Screen (Nueva pantalla de flujo infinito) -->
+        <div class="screen hidden" id="flow-screen" style="display: none;">
+            <h2 class="flow-title">Nuestra historia<br>sigue creciendo... 🌌</h2>
+            <div class="flowing-messages" id="flowing-messages">
+                <!-- Los mensajes se inyectan acá con JS -->
+            </div>
+            <button class="cute-btn glow-btn" id="reset-btn">Volver a abrazarte 💜</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
